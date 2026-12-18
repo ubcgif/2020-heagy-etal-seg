@@ -43,13 +43,11 @@ project:
     - Electromagnetics
     - Machine Learning
     - Near Surface
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: pdf
       url: heagy-et-al-2020-machine-learning-for-the-classification-of-unexploded-ordnance-(uxo)-from-electromagnetic-data.pdf
-      static: true
     - title: slides
       url: presentation/2020-Heagy-et-al-UXO.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
